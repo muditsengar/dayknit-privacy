@@ -33,7 +33,7 @@
       <strong>App:</strong> Dayknit: Habit Tracker<br/>
       <strong>Developer:</strong> Mudit Singh Sengar<br/>
       <strong>Contact:</strong> <a href="mailto:developer.matrology@gmail.com">developer.matrology@gmail.com</a><br/>
-      <strong>Effective date:</strong> 2026-12-24
+      <strong>Effective date:</strong> 2026-12-31
     </div>
   </div></header>
   <main class="wrap">
@@ -45,11 +45,11 @@
     <h2>What stays on your phone</h2>
     <ul>
       <li><strong>Habits, days, notes, reminders and settings</strong> are saved in the app’s private storage. Reminders and widgets work on the phone, without a server.</li>
-      <li><strong>Daily copies:</strong> the app keeps a copy for each of the last 7 days you opened it, only on your phone.</li>
+      <li><strong>Daily copies:</strong> the app keeps a copy for each of the last 7 days you opened it, only on your phone. A habit you delete is gone from these copies after 7 more days on which you open the app.</li>
       <li><strong>Files and pictures</strong> you make with “Export a copy” or “Share” go only where you send or save them.</li>
       <li><strong>Your email address:</strong> if you sign in, the app shows which account you use. The address is not saved on our server.</li>
     </ul>
-    <p><strong>Android’s own backup.</strong> If backup by Google is switched on in your phone’s settings, Android may save the app’s data in your own Google account, to bring it back on a new phone. We cannot see that copy. You control it in Android’s settings.</p>
+    <p><strong>Android’s own backup</strong> does not include this app. Your habits come to a new phone only through online backup or a file you export yourself.</p>
 
     <h2>Online backup (only if you turn it on)</h2>
     <p>Online backup needs your Google account. When you sign in, Google sends the app proof of who you are, which can include your name, email address and picture. The app passes this proof to our server. The server checks it and saves only the number that Google uses for your account. It does not save your name, email address or picture, and we never see your password.</p>
@@ -61,20 +61,25 @@
     <ul>
       <li>when it is opened and closed, for how long, and which screens are opened;</li>
       <li>steps such as “habit marked”, whether that was in the app, a reminder or a widget, and the kind of habit (yes or no, a count, an amount), but not which habit;</li>
-      <li>whether backup, sign-in, notifications and ads worked;</li>
+      <li>whether backup, sign-in, notifications and ads worked, and moments in which the app did not answer;</li>
+      <li>the steps on the page for Dayknit Pro (opened, plan chosen, how it ended) and why a payment did not go through, as Google Play tells it to the app;</li>
+      <li>whether you answered our question about a rating or about news, but not what you write in the Play Store;</li>
       <li>errors, crashes, and the reason Android gives when the app ended;</li>
       <li>the phone’s brand and model, the Android version, the app version, the number of habits, and whether online backup is on.</li>
     </ul>
     <p>They are stored with a random ID that the app makes; installing the app again makes a new one. <strong>Habit names, notes and your email address are not part of these records.</strong> From error messages the app first removes quoted text, email addresses, links, file paths and long numbers.</p>
-    <p><strong>How long:</strong> we delete the records after 180 days, and the entry for your phone 400 days after you last used the app.</p>
+    <p><strong>How long:</strong> we delete the records after 180 days, and the entry for your phone 400 days (about 13 months) after you last used the app.</p>
     <p>Our server’s provider, Cloudflare, keeps technical logs of requests for up to 7 days to find errors and stop abuse. They can include your IP address and an approximate location worked out from it. Our own databases do not store IP addresses.</p>
 
     <h2>Google Analytics and Crashlytics (Firebase)</h2>
-    <p>The same kinds of usage records also go to Google Analytics for Firebase, which adds its own data, such as a random app ID, the advertising ID, the kind of device, the language and an approximate location worked out from the IP address.</p>
+    <p>The same kinds of usage records also go to Google Analytics for Firebase, which adds its own data, such as a random app ID, the kind of device, the language and an approximate location worked out from the IP address. The app does not give it the advertising ID and does not let it use this data for ads. Google keeps the single records for 2 months, and what belongs to the random app ID for up to 14 months after you last used the app.</p>
     <p>If the app crashes or has an error, a report goes to Firebase Crashlytics: the error and where it happened, recent steps in the app, the open screen, the app version, details of the phone and random IDs. The app removes private text from the errors it can handle first; this is not possible for crashes in Android’s own parts. Google keeps crash reports for 90 days.</p>
 
     <h2>Ads (Google AdMob)</h2>
-    <p>Without Dayknit Pro, the app shows ads from Google AdMob. AdMob can use your device’s advertising ID, an approximate location from your IP address, and how you use the app and its ads, to show and measure ads and to stop fraud. In countries where the law asks for it, such as in the European Economic Area, the United Kingdom and Switzerland, you are asked for your consent first, and you can change your choice at any time in Settings › Ad privacy options. We never give your habits or notes to Google for ads. You can delete or reset the advertising ID in Android’s settings, under Privacy or Google › Ads.</p>
+    <p>Without Dayknit Pro, the app shows ads from Google AdMob. AdMob can use your device’s advertising ID, an approximate location from your IP address, and how you use the app and its ads, to show and measure ads and to stop fraud. In countries where the law asks for it, such as in the European Economic Area, the United Kingdom and Switzerland, you are asked for your consent first, and you can change your choice at any time in Settings › Ad privacy options. We never give your habits or notes to Google for ads. Google works with other companies that can show and measure these ads; <a href="https://support.google.com/admob/answer/9012903">Google lists them here</a>. You can delete or reset the advertising ID in Android’s settings, under Privacy or Google › Ads.</p>
+
+    <h2>News from Dayknit (only if you say yes)</h2>
+    <p>If you turn on “News from Dayknit”, Google’s messaging service (Firebase Cloud Messaging) gives your phone an address, so that a short message can reach it when something new is there. The message goes to everybody who said yes; we do not know who that is. Turning it off in Settings › General deletes this address. Until you say yes, the service stays asleep.</p>
 
     <h2>Dayknit Pro (only if you buy it)</h2>
     <p>Google Play takes the payment. We never see your card, your name or your email address. To check and confirm the purchase, to keep Pro switched on and to help with refunds, our server saves: the purchase token and order number from Google, the plan, the dates it started and ends, whether it renews, was cancelled or refunded, the country of the purchase, and a scrambled form of the app’s random ID. With Dayknit Pro the app shows no ads.</p>
@@ -85,17 +90,18 @@
 
     <h2>What the app may access</h2>
     <ul>
-      <li><strong>Notifications, exact alarms, vibration, start after a restart:</strong> for your reminders.</li>
+      <li><strong>Notifications, exact alarms, vibration, start after a restart:</strong> for your reminders, and for news if you turned them on.</li>
       <li><strong>Internet:</strong> for online backup, records, ads and purchases.</li>
       <li><strong>Google Play purchases:</strong> only to sell Dayknit Pro.</li>
       <li><strong>Storage (only Android 12 and older):</strong> to save pictures and files you ask for.</li>
-      <li><strong>Advertising ID:</strong> for Google’s ads and analytics.</li>
+      <li><strong>Advertising ID:</strong> for Google’s ads.</li>
+      <li><strong>Fingerprint and face unlock</strong> appear in the list of permissions because a building block that keeps your sign-in safe can use them. Dayknit does not use them and never asks for them.</li>
     </ul>
     <p>The app does not ask for your location, contacts, camera or microphone.</p>
 
     <h2>Who receives data</h2>
     <div class="card">
-      <p>Google: Google Play (purchases), AdMob (ads), Firebase Analytics, Firebase Crashlytics, Firebase Remote Config (settings for the app) and Google sign-in, under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Cloudflare hosts our server and databases, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>. Their computers can be in other countries than yours. We give data to nobody else, unless the law requires it.</p>
+      <p>Google: Google Play (purchases), AdMob (ads), Firebase Analytics, Firebase Crashlytics, Firebase Remote Config (settings for the app), Firebase Cloud Messaging (news, if you turned them on) and Google sign-in, under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Cloudflare hosts our server and databases, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>. Their computers can be in other countries than yours. We give data to nobody else, unless the law requires it.</p>
     </div>
     <p>Data travels over encrypted connections (HTTPS).</p>
 
@@ -103,9 +109,10 @@
     <p><strong>Your account and online copy, in the app:</strong></p>
     <ol>
       <li>Open Dayknit › Settings › Backup and restore.</li>
+      <li>If you are signed out, sign in with the same Google account.</li>
       <li>Tap “Delete online copy”.</li>
     </ol>
-    <p>This removes your account with us and all habits, days and notes saved online, including deleted habits. What is on your phone stays.</p>
+    <p>This removes your account with us and all habits, days and notes saved online, including deleted habits. What is on your phone stays. Usage records and records of purchases are not tied to your account; they are deleted after the times given above.</p>
     <p><strong>Without the app:</strong> write to <a href="mailto:developer.matrology@gmail.com?subject=Dayknit%3A%20delete%20my%20data">developer.matrology@gmail.com</a> and ask us to delete your data. As we do not save your email address, we may ask you for details that help us find the right account.</p>
     <p><strong>Usage and error records:</strong> use “Email us” in the app and ask us to delete them. The random ID in that email lets us find them. Otherwise they are deleted after the times given above.</p>
     <p><strong>On your phone:</strong> uninstall the app, or clear its data in Android’s settings.</p>
